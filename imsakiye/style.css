@@ -11,6 +11,12 @@ h1{font-family:Georgia,serif;font-weight:400;font-size:1.9rem;line-height:1.25;m
 h2{font-family:Georgia,serif;font-weight:400;color:var(--gold);font-size:1.3rem}
 .lede{color:var(--text-dim);margin:0 0 20px}
 .lede strong{color:var(--text)}
+.summary,.faq{margin:26px 0}
+.summary ul{padding-left:20px;margin:0}
+.summary li{margin:6px 0}
+.summary strong{color:var(--gold)}
+.faq h3{font-size:1.02rem;margin:16px 0 4px;color:var(--text)}
+.faq p{margin:0;color:var(--text-dim)}
 .facts{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:22px}
 .facts div{background:var(--navy-light);border:1px solid var(--line);border-radius:12px;padding:12px}
 .facts span{display:block;font-size:.85rem;color:var(--text-dim)}
