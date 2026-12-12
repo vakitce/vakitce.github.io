@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Vakitçe — Namaz Vakitleri, Ezan ve Kur'an</title>
+<title>Vakitçe — Namaz Vakti, Ezan ve İmsakiye Uygulaması</title>
 <meta name="description" content="Namaz vakitleri, güvenilir ezan bildirimleri, offline Kur'an okuma, hatim takibi, zikir sayacı, kıble pusulası ve cami bulucu — tek uygulamada.">
 <meta property="og:title" content="Vakitçe — Her vakit, huzura bir çağrı.">
 <meta property="og:description" content="Namaz vakitleri, ezan bildirimleri, offline Kur'an okuma ve daha fazlası.">
@@ -22,13 +22,25 @@
       "@id": "https://vakitce.com/#website",
       "url": "https://vakitce.com/",
       "name": "Vakitçe",
-      "inLanguage": "tr"
+      "alternateName": ["Vakitce", "Vakitçe Namaz Vakti"],
+      "inLanguage": "tr",
+      "publisher": {"@id": "https://vakitce.com/#org"}
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://vakitce.com/#org",
+      "name": "Köseoğlu Apps",
+      "url": "https://koseogluapps.com/",
+      "sameAs": [
+        "https://koseogluapps.com/",
+        "https://play.google.com/store/apps/details?id=com.koseoglu.kuranvakitleri"
+      ]
     },
     {
       "@type": "MobileApplication",
       "@id": "https://vakitce.com/#app",
       "name": "Vakitçe: Ezan ve Namaz Vakti",
-      "publisher": {"@type": "Organization", "name": "Köseoğlu Apps", "url": "https://koseogluapps.com/"},
+      "publisher": {"@id": "https://vakitce.com/#org"},
       "alternateName": "Vakitçe",
       "description": "Namaz vakitleri, ezan bildirimleri, çevrimdışı Kur'an okuma, hatim takibi, zikir sayacı, kıble pusulası ve yakın cami bulucu.",
       "operatingSystem": "Android",
@@ -124,7 +136,23 @@
     letter-spacing: 0.02em;
     color: var(--gold);
   }
-  .hero h1 {
+  .brand-row h1.brand-h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 400;
+    font-size: 1.65rem;
+    letter-spacing: 0.02em;
+    color: var(--gold);
+    margin: 0;
+    line-height: 1.2;
+  }
+  .brand-row h1.brand-h1 small {
+    display: block;
+    font-family: inherit;
+    font-size: 0.55em;
+    letter-spacing: 0;
+    color: var(--text-dim);
+  }
+  .hero p.slogan {
     font-family: Georgia, "Times New Roman", serif;
     font-weight: 400;
     font-size: 2.5rem;
@@ -132,7 +160,7 @@
     margin: 0 0 0.9rem;
     color: var(--text);
   }
-  .hero h1 em {
+  .hero p.slogan em {
     font-style: normal;
     color: var(--gold);
   }
@@ -346,9 +374,9 @@
     <div>
       <div class="brand-row">
         <img src="assets/app_icon.png" alt="Vakitçe uygulama simgesi">
-        <span>VAKİTÇE</span>
+        <h1 class="brand-h1">Vakitçe <small>namaz vakti, ezan ve imsakiye uygulaması</small></h1>
       </div>
-      <h1>Her vakit, <em>huzura</em> bir çağrı.</h1>
+      <p class="slogan">Her vakit, <em>huzura</em> bir çağrı.</p>
       <p class="lede">Namaz vakitleri, güvenilir ezan bildirimleri, tamamen çevrimdışı Kur'an okuma, hatim takibi, zikir sayacı, kıble pusulası ve yakın cami bulucu — tek uygulamada, reklamsız kullanım seçeneğiyle.</p>
       <div class="cta-row">
         <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.koseoglu.kuranvakitleri&hl=tr" aria-label="Google Play'den indirin">
