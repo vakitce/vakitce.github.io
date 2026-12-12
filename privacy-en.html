@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vakitçe — Privacy Policy</title>
+<link rel="canonical" href="https://vakitce.com/privacy-en.html">
+<style>
+  :root {
+    --navy: #0C2233;
+    --navy-light: #123049;
+    --gold: #E8CD96;
+    --text: #F3E9D2;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    background: var(--navy);
+    color: var(--text);
+    line-height: 1.6;
+  }
+  header {
+    text-align: center;
+    padding: 3rem 1.5rem 1.5rem;
+  }
+  h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    color: var(--gold);
+    margin: 0 0 0.25rem;
+    font-size: 1.6rem;
+  }
+  header a {
+    color: var(--gold);
+    opacity: 0.8;
+    font-size: 0.9rem;
+  }
+  main {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 1rem 1.5rem 4rem;
+  }
+  .card {
+    background: var(--navy-light);
+    border: 1px solid rgba(232,205,150,0.25);
+    border-radius: 16px;
+    padding: 1.5rem 1.75rem;
+  }
+  h2 {
+    color: var(--gold);
+    font-size: 1.05rem;
+    margin-top: 1.75rem;
+  }
+  h2:first-child { margin-top: 0; }
+  ul { padding-left: 1.2rem; }
+  li { margin-bottom: 0.6rem; }
+  a { color: var(--gold); }
+  .note {
+    margin-top: 2rem;
+    padding-top: 1rem;
+    border-top: 1px solid rgba(232,205,150,0.2);
+    font-size: 0.85rem;
+    opacity: 0.75;
+  }
+  footer {
+    text-align: center;
+    padding: 1.5rem;
+    font-size: 0.85rem;
+    opacity: 0.7;
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Privacy Policy</h1>
+  <a href="index.html">&larr; Vakitçe home</a> · <a href="privacy.html" hreflang="tr" lang="tr">Türkçe</a>
+</header>
+<main>
+  <div class="card">
+    <p><strong>Controller:</strong> Ahmet Köseoğlu (independent developer), <a href="mailto:vakitceapp@gmail.com">vakitceapp@gmail.com</a>. Vakitçe is not affiliated with the Turkish Presidency of Religious Affairs (Diyanet). The Turkish version of this policy also serves as the KVKK (Turkish data protection law) information notice; if the two versions differ, the Turkish version prevails for users in Türkiye.</p>
+
+    <h2>No account</h2>
+    <p>Vakitçe does not require an account. Your selected city, settings, counters, khatm progress and preferences stay on your device. Vakitçe does not collect health, financial, contacts, precise location, browsing or search history. Vakitçe is not directed at children under 13 and does not knowingly collect personal data from children.</p>
+
+    <h2>Prayer times and content</h2>
+    <p>Prayer times and the daily verse/hadith/dua are requested through our server component (Google Cloud Functions) from Diyanet's service, or calculated on your device outside Türkiye. Only location/date parameters are sent, never your name or contact details. The Qur'an text and translation are built into the app and work offline. Qur'an recitation audio is streamed from a public CDN; only the requested verse number is sent.</p>
+
+    <h2>Location (optional)</h2>
+    <p>If you tap "Auto-Detect My Location", your approximate location is read once and converted on the device to a province/district; coordinates are not stored. If you open the Mosque Finder, your approximate location is sent once to OpenStreetMap's Overpass API to list nearby mosques. You can always choose your city manually.</p>
+
+    <h2>Ads</h2>
+    <p>Google AdMob shows a small banner on the home screen; at most one app-open ad on a cold start (not during the first 24 hours after installation, not more than once a day, not when you open the app from an adhan notification, never to Premium subscribers); and an optional rewarded ad only when you tap the button for it. There are no ads inside prayer time, adhan, Qur'an or dua screens. Google uses your advertising ID on Android or, on iPhone/iPad, the IDFA only if you allow tracking. In the EEA, UK and Switzerland, Google's consent message asks for your consent before personalised ads. Premium subscribers see no ads. Optional one-time tips unlock nothing and do not remove ads.</p>
+
+    <h2>Identifiers</h2>
+    <p>Vakitçe never links your name, e-mail or phone number to an identifier. The Google services we use create random identifiers on the device: the Firebase installation ID and Google Analytics app-instance ID, the Crashlytics installation ID, a Firebase Cloud Messaging push token for announcements (linked to Apple's push token on iPhone/iPad), and the identifier for vendor (IDFV) on iPhone/iPad. These are removed from the device when you delete the app. On Android you can reset or delete your advertising ID in Settings → Privacy → Ads.</p>
+
+    <h2>Analytics and ad measurement</h2>
+    <p>We use Google Analytics for Firebase to understand app usage and to measure which ads lead to subscriptions. It collects automatic events (first open, session start, app update), a few in-app events (paywall view, checkout start/cancel/error, purchase with price and currency, how the city was chosen on first run — no coordinates), an app-instance ID, device/OS information, IDFV on iOS, and an approximate location (country/city) derived from your IP address. On iPhone/iPad, use of this data for advertising is off unless you allow tracking. No name, e-mail or phone number is ever added.</p>
+
+    <h2>Crash reports</h2>
+    <p>Firebase Crashlytics receives stack traces, device model, OS and app version, and a random installation ID, so we can fix crashes.</p>
+
+    <h2>Announcements</h2>
+    <p>Optional announcement notifications use Firebase Cloud Messaging (a push token and a general topic subscription). They are off by default on iPhone/iPad and can be turned off in Settings → "Announcement notifications". Adhan notifications are scheduled locally on your device and do not use our server. When an announcement is opened, only that announcement's total counter is increased; no device ID, IP address or personal data is recorded with it.</p>
+
+    <h2>Contact form</h2>
+    <p>If you write to us from the app, your message, any optional name/e-mail and the diagnostic details you can see and switch off before sending are e-mailed to the developer through our server component. A random ticket key, short code, date and our replies are stored on our server for 180 days so we can reply in the app; the message text and your contact details are not stored on the server.</p>
+
+    <h2>Purchases</h2>
+    <p>Subscriptions and optional one-time tips are processed by Google Play or the Apple App Store. We never see your payment details. Tips are not charitable donations and unlock nothing.</p>
+
+    <h2>Store reviews</h2>
+    <p>Public store reviews may be summarised, without author names, by Google Cloud's AI service for internal reporting. This is not data the app collects from you.</p>
+
+    <h2>Retention</h2>
+    <ul>
+      <li>On-device data: until you delete the app or clear its data.</li>
+      <li>Contact e-mails: up to 24 months after your request is closed. Ticket records on our server: deleted automatically after 180 days.</li>
+      <li>Crashlytics: 90 days.</li>
+      <li>Google Analytics: event data 2 months, user-level data 14 months (aggregated report totals are not affected).</li>
+      <li>Firebase installation IDs and push tokens: deleted under Google's rules when the app is no longer used or deletion is requested.</li>
+      <li>Server request logs (may include IP addresses, used only for security and operation): up to 30 days.</li>
+      <li>Aggregate counters contain no personal data and may be kept indefinitely. Ad data is subject to Google's policies.</li>
+    </ul>
+
+    <h2>Deleting your data</h2>
+    <p>There is no account, so your data is not linked to a person. Deleting the app removes everything on the device. To have your e-mails to us deleted, write to <a href="mailto:vakitceapp@gmail.com">vakitceapp@gmail.com</a>. To break the link with analytics data, delete the app and, on Android, reset your advertising ID.</p>
+
+    <h2>Your choices</h2>
+    <ul>
+      <li>iPhone/iPad: Settings → Privacy &amp; Security → Tracking. With tracking off, the IDFA is not used and analytics data is not used for advertising.</li>
+      <li>EEA/UK/Switzerland: to change your choice in the ad consent message, clear the app's data or reinstall the app and the message is shown again; you can also write to <a href="mailto:vakitceapp@gmail.com">vakitceapp@gmail.com</a>.</li>
+      <li>Announcement notifications: in the app's Settings.</li>
+      <li>Location: revoke the permission in your system settings at any time; you can always choose your city manually.</li>
+    </ul>
+
+    <h2>Users in the EEA, UK and Switzerland (GDPR)</h2>
+    <p>Legal bases: legitimate interests for operating the app, crash reports, app analytics, ad measurement and replying to you (Art. 6(1)(f)); contract for purchases (Art. 6(1)(b)); your consent for personalised ads (Art. 6(1)(a)), requested by Google's consent message when the app starts. On iPhone/iPad, use of the IDFA and of analytics data for advertising also depends on your tracking permission. You may withdraw consent at any time (this does not affect earlier processing), and request access, rectification, erasure, restriction or portability, or object to processing based on legitimate interests. You may also complain to your local data-protection authority. Data may be transferred to Google in the US under Standard Contractual Clauses and, where applicable, the EU–US Data Privacy Framework. No decision with legal effects is made about you by automated means or profiling.</p>
+
+    <h2>Contact</h2>
+    <p>Questions and requests: <a href="mailto:vakitceapp@gmail.com">vakitceapp@gmail.com</a>. We answer within 30 days. Terms of Use: <a href="terms.html">terms.html</a> (English summary included).</p>
+
+    <p class="note">Last updated: 13 December 2026.</p>
+  </div>
+</main>
+<footer>
+  &copy; 2026 Vakitçe
+  <br><a href="https://koseogluapps.com/" style="display:inline-flex;align-items:center;gap:6px;min-height:44px;color:inherit;text-decoration:none"><img src="/assets/koseogluapps.svg" width="18" height="18" alt="" style="display:block">A Köseoğlu Apps app</a>
+</footer>
+</body>
+</html>
