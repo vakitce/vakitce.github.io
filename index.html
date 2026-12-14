@@ -60,7 +60,8 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&display=swap" rel="stylesheet"></noscript>
 <style>
   :root {
     --navy: #0C2233;
@@ -373,7 +374,7 @@
   <div class="hero-inner">
     <div>
       <div class="brand-row">
-        <img src="assets/app_icon.png" alt="Vakitçe uygulama simgesi">
+        <picture><source type="image/webp" srcset="assets/app_icon-156.webp"><img src="assets/app_icon.png" alt="Vakitçe uygulama simgesi" width="52" height="52"></picture>
         <h1 class="brand-h1">Vakitçe <small>namaz vakti, ezan ve imsakiye uygulaması</small></h1>
       </div>
       <p class="slogan">Her vakit, <em>huzura</em> bir çağrı.</p>
@@ -395,7 +396,7 @@
       </div>
     </div>
     <div class="hero-art">
-      <img src="assets/hero_screenshot.png" alt="Vakitçe uygulama ekran görüntüsü — ana ekran ve Fatiha suresi">
+      <picture><source type="image/webp" srcset="assets/hero_screenshot-360.webp 360w, assets/hero_screenshot.webp 506w" sizes="(max-width: 760px) 180px, 270px"><img src="assets/hero_screenshot.png" alt="Vakitçe uygulama ekran görüntüsü — ana ekran ve Fatiha suresi" width="506" height="900" fetchpriority="high"></picture>
     </div>
   </div>
 </section>
