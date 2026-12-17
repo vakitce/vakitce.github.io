@@ -212,10 +212,11 @@
     justify-content: center;
   }
   .hero-art img {
+    /* Yükseklik baştan sabit: resim inmeden yer ayrılır, metin kaymaz (CLS) */
     max-width: 100%;
     width: auto;
-    height: auto;
-    max-height: 480px;
+    height: 480px;
+    aspect-ratio: 506 / 900;
     filter: drop-shadow(0 18px 40px rgba(0,0,0,0.45));
   }
 
@@ -364,7 +365,7 @@
     .hero p.lede { margin-left: auto; margin-right: auto; }
     .cta-row { justify-content: center; }
     .hero-art { order: -1; }
-    .hero-art img { max-height: 320px; }
+    .hero-art img { height: 320px; }
     .feature-grid { grid-template-columns: 1fr; }
   }
 </style>
