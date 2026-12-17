@@ -55,3 +55,5 @@ tr.today{background:rgba(232,205,150,.16);outline:2px solid var(--gold);outline-
 @media print{body{background:#fff;color:#000}.top,.cta,.all,.tools .print,footer,.crumbs{display:none}.table-wrap{border:0;background:#fff;overflow:visible}table{min-width:0}th,td,caption,.key,h1,h2,.lede,.summary li,.faq p{color:#000}tr.today{outline:0;background:none}}
 footer{text-align:center;padding:24px 16px 32px;border-top:1px solid var(--line);font-size:.9rem;color:var(--text-dim)}
 @media (max-width:640px){h1{font-size:1.55rem}.facts{grid-template-columns:repeat(2,1fr)}.cta{flex-direction:column;align-items:stretch}.play{justify-content:center}}
+.sayac{margin:14px 0;padding:12px 14px;border-radius:10px;background:#eef6f1;border:1px solid #cfe5d7;font-size:1.02rem}
+.sayac strong{font-size:1.1em}
