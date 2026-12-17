@@ -30,6 +30,7 @@
   <div><span>Kadir Gecesi</span><strong>5 Mart</strong><small>5 Mart'ı 6 Mart'a bağlayan gece</small></div>
   <div><span>Ramazan Bayramı</span><strong>9 Mart</strong><small>1. gün</small></div>
 </div>
+<p class="sayac" id="sayac" aria-live="polite">Sinop için iftara ve sahura kalan süre Ramazan boyunca burada canlı gösterilir.</p>
 <p class="tools"><button type="button" class="print" onclick="window.print()">Yazdır / PDF olarak kaydet</button> <span class="updated">Vakitler Diyanet'ten <time datetime="2026-10-10">10 Ekim 2026</time> tarihinde alındı.</span></p>
 <div class="table-wrap" tabindex="0" role="region" aria-label="Sinop 2027 imsakiye tablosu">
 <table>
@@ -138,6 +139,30 @@
       el.hidden = v && el.getAttribute('data-il').indexOf(v) === -1;
     });
   });
+})();
+
+(function () {
+  var el = document.getElementById('sayac'); if (!el) return;
+  var rows = [].slice.call(document.querySelectorAll('tr[data-date]'));
+  if (!rows.length) return;
+  function at(r, i) { return new Date(r.getAttribute('data-date') + 'T' + r.cells[i].textContent.trim() + ':00+03:00'); }
+  function fmt(ms) { var m = Math.ceil(ms / 60000), h = Math.floor(m / 60); m = m % 60; return (h ? h + ' saat ' : '') + m + ' dakika'; }
+  function tick() {
+    var now = window.__sayacSimdi ? new Date(window.__sayacSimdi) : new Date();
+    var first = at(rows[0], 2), last = at(rows[rows.length - 1], 3), txt = '';
+    if (now < first) {
+      var d = Math.ceil((first - now) / 86400000);
+      txt = d > 1 ? 'Ramazan’a <strong>' + d + ' gün</strong> kaldı (ilk imsak ' + rows[0].cells[2].textContent.trim() + ').' : 'İlk imsaka <strong>' + fmt(first - now) + '</strong> kaldı.';
+    } else if (now <= last) {
+      for (var i = 0; i < rows.length; i++) {
+        var im = at(rows[i], 2), ift = at(rows[i], 3);
+        if (now < im) { txt = 'İmsaka (sahurun bitişine) <strong>' + fmt(im - now) + '</strong> kaldı — ' + rows[i].cells[2].textContent.trim() + '.'; break; }
+        if (now < ift) { txt = 'İftara <strong>' + fmt(ift - now) + '</strong> kaldı — ' + rows[i].cells[3].textContent.trim() + '.'; break; }
+      }
+    } else { el.hidden = true; return; }
+    if (txt) el.innerHTML = txt;
+  }
+  tick(); setInterval(tick, 30000);
 })();
 </script>
 </body>
