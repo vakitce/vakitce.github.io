@@ -69,6 +69,15 @@
 </tbody>
 </table>
 </div>
+<aside class="promo" aria-label="Vakitçe uygulaması">
+  <a class="promo-img" data-ios="https://apps.apple.com/app/id6813171332" href="https://play.google.com/store/apps/details?id=com.koseoglu.kuranvakitleri&amp;hl=tr&amp;referrer=utm_source%3Dvakitce.com%26utm_medium%3Dweb%26utm_campaign%3Dimsakiye_rotterdam_orta"><img src="../../assets/vakitce-ezan-vakitleri.webp" alt="Vakitçe ana ekranı: sıradaki namaz vakti, kalan süre ve ezan bildirimi düğmeleri" width="640" height="647" loading="lazy" decoding="async"></a>
+  <div class="promo-txt">
+    <strong>Ezan vaktini telefonun hatırlatsın</strong>
+    <p>Vakitçe namaz vakitlerinde ezan bildirimi gönderir. İnternet olmadan da çalışır, ücretsizdir.</p>
+    <div class="promo-btn"><a class="play" href="https://play.google.com/store/apps/details?id=com.koseoglu.kuranvakitleri&amp;hl=tr&amp;referrer=utm_source%3Dvakitce.com%26utm_medium%3Dweb%26utm_campaign%3Dimsakiye_rotterdam_orta">Google Play'den indir</a><a class="play appstore" href="https://apps.apple.com/app/id6813171332">App Store'dan indir</a></div>
+  </div>
+</aside>
+
 
 <section class="summary" aria-labelledby="ozet">
 <h2 id="ozet">Rotterdam 2027 Ramazan özeti</h2>
@@ -95,13 +104,13 @@
 <p>Tablodaki saatler Rotterdam yerel saatidir (Türkiye saatinin 2 saat gerisinde).</p>
 </section>
 
-<aside class="cta">
-  <div>
-    <strong>Sahur ve iftar vaktini kaçırmayın</strong>
-    <p>Vakitçe, imsak ve iftar vakitlerinde ezan bildirimi gönderir. İnternet olmadan da çalışır, ücretsizdir.</p>
-    <p class="cta-not">iPhone sürümü Avrupa App Store'unda yakında; şimdilik Android'de Google Play'den indirebilirsiniz.</p>
+<aside class="promo" aria-label="Vakitçe uygulaması">
+  <a class="promo-img" data-ios="https://apps.apple.com/app/id6813171332" href="https://play.google.com/store/apps/details?id=com.koseoglu.kuranvakitleri&amp;hl=tr&amp;referrer=utm_source%3Dvakitce.com%26utm_medium%3Dweb%26utm_campaign%3Dimsakiye_rotterdam_son"><img src="../../assets/vakitce-ibadet-araclari.webp" alt="Vakitçe menüsü: zikir, Esmaül Hüsna, kıble, namaz ve abdest" width="640" height="855" loading="lazy" decoding="async"></a>
+  <div class="promo-txt">
+    <strong>Kıble, zikir ve cami bulucu tek uygulamada</strong>
+    <p>Kur’an, dualar, Esmaül Hüsna ve namaz rehberi de Vakitçe’de.</p>
+    <div class="promo-btn"><a class="play" href="https://play.google.com/store/apps/details?id=com.koseoglu.kuranvakitleri&amp;hl=tr&amp;referrer=utm_source%3Dvakitce.com%26utm_medium%3Dweb%26utm_campaign%3Dimsakiye_rotterdam_son">Google Play'den indir</a><a class="play appstore" href="https://apps.apple.com/app/id6813171332">App Store'dan indir</a></div>
   </div>
-  <a class="play" href="https://play.google.com/store/apps/details?id=com.koseoglu.kuranvakitleri&hl=tr&referrer=utm_source%3Dvakitce.com%26utm_medium%3Dweb%26utm_campaign%3Dimsakiye_rotterdam">Google Play'den indir</a>
 </aside>
 
 <p class="source">Vakitler <strong>Diyanet İşleri Başkanlığı</strong> Awqat Salah namaz vakti servisinden alınmıştır (Hollanda, Rotterdam). Vakitçe bağımsız bir uygulamadır; Diyanet İşleri Başkanlığı'nın resmî ürünü değildir ve onunla bağlantılı değildir. Vakitler şehir merkezi içindir; çevre ilçelerde birkaç dakika fark olabilir. Vakitçe uygulaması Türkiye dışında vakitleri Muslim World League yöntemiyle hesaplar; uygulamadaki saatler bu tablodan birkaç dakika farklı olabilir.</p>
@@ -156,6 +165,13 @@
     if (txt) el.innerHTML = txt;
   }
   tick(); setInterval(tick, 30000);
+})();
+</script>
+<script>
+(function () {
+  if (/iPhone|iPad|iPod/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1)) {
+    document.querySelectorAll('a[data-ios]').forEach(function (a) { a.href = a.getAttribute('data-ios'); });
+  }
 })();
 </script>
 </body>
