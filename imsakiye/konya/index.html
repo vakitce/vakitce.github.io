@@ -70,6 +70,15 @@
 </table>
 </div>
 
+<aside class="promo" aria-label="Vakitçe uygulaması">
+  <a class="promo-img" data-ios="https://apps.apple.com/tr/app/id6813171332" href="https://play.google.com/store/apps/details?id=com.koseoglu.kuranvakitleri&hl=tr&referrer=utm_source%3Dvakitce.com%26utm_medium%3Dweb%26utm_campaign%3Dimsakiye_konya_orta"><img src="../../assets/vakitce-ezan-vakitleri.webp" alt="Vakitçe ana ekranı: sıradaki namaz vakti, kalan süre ve ezan bildirimi düğmeleri" width="640" height="647" loading="lazy" decoding="async"></a>
+  <div class="promo-txt">
+    <strong>Ezan vaktini telefonun hatırlatsın</strong>
+    <p>Vakitçe namaz vakitlerinde ezan bildirimi gönderir. İnternet olmadan da çalışır, ücretsizdir.</p>
+    <div class="promo-btn"><a class="play" href="https://play.google.com/store/apps/details?id=com.koseoglu.kuranvakitleri&hl=tr&referrer=utm_source%3Dvakitce.com%26utm_medium%3Dweb%26utm_campaign%3Dimsakiye_konya_orta">Google Play'den indir</a><a class="play appstore" href="https://apps.apple.com/tr/app/id6813171332">App Store'dan indir</a></div>
+  </div>
+</aside>
+
 <section class="summary" aria-labelledby="ozet">
 <h2 id="ozet">Konya 2027 Ramazan özeti</h2>
 <ul>
@@ -115,13 +124,13 @@
 </ul>
 </section>
 
-<aside class="cta">
-  <div>
-    <strong>Sahur ve iftar vaktini kaçırmayın</strong>
-    <p>Vakitçe, imsak ve iftar vakitlerinde ezan bildirimi gönderir. İnternet olmadan da çalışır, ücretsizdir.</p>
+<aside class="promo" aria-label="Vakitçe uygulaması">
+  <a class="promo-img" data-ios="https://apps.apple.com/tr/app/id6813171332" href="https://play.google.com/store/apps/details?id=com.koseoglu.kuranvakitleri&hl=tr&referrer=utm_source%3Dvakitce.com%26utm_medium%3Dweb%26utm_campaign%3Dimsakiye_konya_son"><img src="../../assets/vakitce-ibadet-araclari.webp" alt="Vakitçe menüsü: zikir, Esmaül Hüsna, kıble, namaz ve abdest" width="640" height="855" loading="lazy" decoding="async"></a>
+  <div class="promo-txt">
+    <strong>Kıble, zikir ve cami bulucu tek uygulamada</strong>
+    <p>Kur’an, dualar, Esmaül Hüsna ve namaz rehberi de Vakitçe’de.</p>
+    <div class="promo-btn"><a class="play" href="https://play.google.com/store/apps/details?id=com.koseoglu.kuranvakitleri&hl=tr&referrer=utm_source%3Dvakitce.com%26utm_medium%3Dweb%26utm_campaign%3Dimsakiye_konya_son">Google Play'den indir</a><a class="play appstore" href="https://apps.apple.com/tr/app/id6813171332">App Store'dan indir</a></div>
   </div>
-  <a class="play" href="https://play.google.com/store/apps/details?id=com.koseoglu.kuranvakitleri&hl=tr&referrer=utm_source%3Dvakitce.com%26utm_medium%3Dweb%26utm_campaign%3Dimsakiye_konya">Google Play'den indir</a>
-  <a class="play appstore" href="https://apps.apple.com/tr/app/id6813171332">App Store'dan indir</a>
 </aside>
 
 <p class="source">Vakitler <strong>Diyanet İşleri Başkanlığı</strong> Awqat Salah namaz vakti servisinden alınmıştır. Vakitçe bağımsız bir uygulamadır; Diyanet İşleri Başkanlığı'nın resmî ürünü değildir ve onunla bağlantılı değildir. Vakitler il merkezi içindir; ilçelerde birkaç dakika fark olabilir.</p>
@@ -143,6 +152,10 @@
   var iso = t.getFullYear() + '-' + String(t.getMonth() + 1).padStart(2, '0') + '-' + String(t.getDate()).padStart(2, '0');
   var row = document.querySelector('tr[data-date="' + iso + '"]');
   if (row) { row.classList.add('today'); row.setAttribute('aria-current', 'date'); }
+  // iPadOS kendini Mac olarak tanıtır; dokunmatik nokta sayısıyla ayrılır.
+  if (/iPhone|iPad|iPod/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1)) {
+    document.querySelectorAll('a[data-ios]').forEach(function (a) { a.href = a.getAttribute('data-ios'); });
+  }
   var q = document.getElementById('il-ara');
   if (q) q.addEventListener('input', function () {
     var v = q.value.toLocaleLowerCase('tr-TR').trim();
